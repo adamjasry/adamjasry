@@ -1,9 +1,9 @@
-### Hi, I'm Adam 👋
+### Hi, im Adam 👋
 
-Cybersecurity student focused on understanding system internals, security operations, and automation. 
+Cybersecurity student that just trying out stuff
 
 ### 🛠️ Tech Stack & Skills
-- **Languages:** Python, Bash, C, C++ 
+- **Languages:** Python, Bash, C, sql
 - **Focus Areas:** SOC, log analysis, and security automation
 - **Environments:** idk
 
